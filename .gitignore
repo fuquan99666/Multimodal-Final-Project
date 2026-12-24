@@ -38,11 +38,22 @@ data/flickr30k/
 data/imagenet1k/val/
 data/*-c/
 data/*.tar
+data/*.tar.gz
 data/*.zip
 data/*.pth
 data/*.pt
 data/*.npy
 data/*.npz
+data/dtd/
+data/eurosat/
+data/flowers-102/
+data/food-101/
+data/oxford-iiit-pet/
+data/NWPU-RESISC45/
+data/cifar-10-batches-py/
+data/cifar-100-python/
+data/val_256/
+data/places365_val.txt
 
 # OS/editor
 .DS_Store
